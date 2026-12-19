@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="quota-demo.gif" alt="QuotaReaper Demo" width="100%" />
+  <img src="quota-demo.gif?v=2" alt="QuotaReaper Demo" width="100%" />
 </p>
 
 <h1 align="center">QUOTA-REAPER</h1>
