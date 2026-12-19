@@ -1,8 +1,10 @@
 <p align="center">
-  <img src="quota-reaper.jpg" alt="QUOTA-REAPER Banner" width="100%" />
+  <img src="quota-banner.jpg" alt="QUOTA-REAPER Banner" width="100%" />
 </p>
 
-![QuotaReaper Demo](quota-demo.gif)
+<p align="center">
+  <img src="quota-demo.gif" alt="QuotaReaper Demo" width="100%" />
+</p>
 
 <h1 align="center">QUOTA-REAPER</h1>
 
@@ -37,4 +39,4 @@ Free-tier APIs (Gemini, Groq, OpenRouter, Cerebras) give you plenty of raw compu
 
 ### 1. Watch the 4-second failover demo (no keys required)
 ```bash
-python3 quota_reaper.py --demo
+python3 quota-reaper.py --demo
