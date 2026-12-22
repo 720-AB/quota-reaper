@@ -40,3 +40,14 @@ Free-tier APIs (Gemini, Groq, OpenRouter, Cerebras) give you plenty of raw compu
 ### 1. Watch the 4-second failover demo (no keys required)
 ```bash
 python3 quota-reaper.py --demo
+```
+
+
+Part of the Reaper Suite
+- [`bloat-reaper`](https://github.com/720-AB/bloat-reaper) — Anti-bloat diff guardrail
+- [`quota-reaper`](https://github.com/720-AB/quota-reaper) — Free-tier LLM swarm & 429 hot-swapper
+- [`ghost-reaper`](https://github.com/720-AB/ghost-reaper) — Orphaned module detector
+- [`secret-reaper`](https://github.com/720-AB/secret-reaper) — Dual-engine secret scanner
+- [`dep-reaper`](https://github.com/720-AB/dep-reaper) — Stdlib-replaceable & duplicate dependency auditor
+- [`mock-reaper`](https://github.com/720-AB/mock-reaper) — Leftover mock/stub/lorem ipsum scanner
+
